@@ -1,0 +1,132 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "LargeScale-WideBand: Code for the acquisition of large-scale and wide-band field potential recordings"
+type: software
+repository-code: "https://github.com/RamonCortadella/LargeScale-WideBand"
+license: GPL-3.0
+authors:
+  - given-names: Ramon
+    family-names: Garcia-Cortadella
+    affiliation: >-
+      Division of Neurobiology, Faculty of Biology, Ludwig-Maximilians-Universität München, 82152 Planegg-Martinsried, Germany;
+      Institut de Microelectrònica de Barcelona, IMB-CNM (CSIC), Esfera UAB, Bellaterra, 08193 Barcelona, Spain;
+      Centro de Investigación Biomédica en Red en Bioingeniería, Biomateriales y Nanomedicina (CIBER-BBN), 28029 Madrid, Spain
+  - given-names: Arash
+    family-names: Shahidi
+    affiliation: >-
+      Division of Neurobiology, Faculty of Biology, Ludwig-Maximilians-Universität München, 82152 Planegg-Martinsried, Germany;
+      Graduate School of Systemic Neurosciences (GSN), LMU Munich, 82152 Planegg-Martinsried, Germany
+  - given-names: Jose
+    family-names: Cisneros-Fernandez
+    affiliation: "Institut de Microelectrònica de Barcelona, IMB-CNM (CSIC), Esfera UAB, Bellaterra, 08193 Barcelona, Spain"
+  - given-names: Gerrit
+    family-names: Schwesig
+    affiliation: >-
+      Division of Neurobiology, Faculty of Biology, Ludwig-Maximilians-Universität München, 82152 Planegg-Martinsried, Germany;
+      Graduate School of Systemic Neurosciences (GSN), LMU Munich, 82152 Planegg-Martinsried, Germany
+  - given-names: Anna
+    family-names: Umurzakova
+    affiliation: "Graduate School of Systemic Neurosciences (GSN), LMU Munich, 82152 Planegg-Martinsried, Germany"
+  - given-names: Nathan
+    family-names: Schäfer
+    affiliation: "Centro de Investigación Biomédica en Red en Bioingeniería, Biomateriales y Nanomedicina (CIBER-BBN), 28029 Madrid, Spain"
+  - given-names: Javier
+    family-names: Aguilar
+    affiliation: >-
+      Institut de Microelectrònica de Barcelona, IMB-CNM (CSIC), Esfera UAB, Bellaterra, 08193 Barcelona, Spain;
+      Centro de Investigación Biomédica en Red en Bioingeniería, Biomateriales y Nanomedicina (CIBER-BBN), 28029 Madrid, Spain
+  - given-names: Eduard
+    family-names: Masvidal-Codina
+    affiliation: >-
+      Catalan Institute of Nanoscience and Nanotechnology (ICN2), CSIC and BIST, Campus UAB, Bellaterra, 08193 Barcelona, Spain;
+      Institut de Microelectrònica de Barcelona, IMB-CNM (CSIC), Esfera UAB, Bellaterra, 08193 Barcelona, Spain;
+      Centro de Investigación Biomédica en Red en Bioingeniería, Biomateriales y Nanomedicina (CIBER-BBN), 28029 Madrid, Spain
+  - given-names: Elena
+    family-names: Del Corro
+    affiliation: "Catalan Institute of Nanoscience and Nanotechnology (ICN2), CSIC and BIST, Campus UAB, Bellaterra, 08193 Barcelona, Spain"
+  - given-names: Rainer
+    family-names: Mohrlok
+    affiliation: "Multi Channel Systems MCS GmbH, 72770 Reutlingen, Germany"
+  - given-names: Marius
+    family-names: Kurnoth
+    affiliation: "Multi Channel Systems MCS GmbH, 72770 Reutlingen, Germany"
+  - given-names: Jens
+    family-names: Paetzold
+    affiliation: "Multi Channel Systems MCS GmbH, 72770 Reutlingen, Germany"
+  - given-names: Hans
+    family-names: Loeffler
+    affiliation: "Multi Channel Systems MCS GmbH, 72770 Reutlingen, Germany"
+  - given-names: Christoph
+    family-names: Jeschke
+    affiliation: "Multi Channel Systems MCS GmbH, 72770 Reutlingen, Germany"
+  - given-names: Jannis
+    family-names: Meents
+    affiliation: "Multi Channel Systems MCS GmbH, 72770 Reutlingen, Germany"
+  - given-names: Xavi
+    family-names: Illa
+    affiliation: >-
+      Institut de Microelectrònica de Barcelona, IMB-CNM (CSIC), Esfera UAB, Bellaterra, 08193 Barcelona, Spain;
+      Centro de Investigación Biomédica en Red en Bioingeniería, Biomateriales y Nanomedicina (CIBER-BBN), 28029 Madrid, Spain
+  - given-names: Francesc
+    family-names: Serra-Graells
+    affiliation: "Institut de Microelectrònica de Barcelona, IMB-CNM (CSIC), Esfera UAB, Bellaterra, 08193 Barcelona, Spain"
+  - given-names: Anton
+    family-names: Guimerà-Brunet
+    affiliation: >-
+      Institut de Microelectrònica de Barcelona, IMB-CNM (CSIC), Esfera UAB, Bellaterra, 08193 Barcelona, Spain;
+      Centro de Investigación Biomédica en Red en Bioingeniería, Biomateriales y Nanomedicina (CIBER-BBN), 28029 Madrid, Spain
+  - given-names: "Jose A."
+    family-names: Garrido
+    affiliation: >-
+      Catalan Institute of Nanoscience and Nanotechnology (ICN2), CSIC and BIST, Campus UAB, Bellaterra, 08193 Barcelona, Spain;
+      ICREA, Pg. Lluís Companys 23, 08010 Barcelona, Spain
+  - given-names: Anton
+    family-names: Sirota
+    affiliation: >-
+      Division of Neurobiology, Faculty of Biology, Ludwig-Maximilians-Universität München, 82152 Planegg-Martinsried, Germany;
+      Bernstein Center for Computational Neuroscience, 82152 Planegg-Martinsried, Germany
+preferred-citation:
+  type: article
+  title: "DC-coupled electrophysiological imaging reveals infra-slow potentials linked to brain states"
+  notes: "Manuscript accepted/in press at Neuron (Cell Press); volume, pages and DOI to be added once assigned."
+  authors:
+    - given-names: Ramon
+      family-names: Garcia-Cortadella
+    - given-names: Arash
+      family-names: Shahidi
+    - given-names: Jose
+      family-names: Cisneros-Fernandez
+    - given-names: Gerrit
+      family-names: Schwesig
+    - given-names: Anna
+      family-names: Umurzakova
+    - given-names: Nathan
+      family-names: Schäfer
+    - given-names: Javier
+      family-names: Aguilar
+    - given-names: Eduard
+      family-names: Masvidal-Codina
+    - given-names: Elena
+      family-names: Del Corro
+    - given-names: Rainer
+      family-names: Mohrlok
+    - given-names: Marius
+      family-names: Kurnoth
+    - given-names: Jens
+      family-names: Paetzold
+    - given-names: Hans
+      family-names: Loeffler
+    - given-names: Christoph
+      family-names: Jeschke
+    - given-names: Jannis
+      family-names: Meents
+    - given-names: Xavi
+      family-names: Illa
+    - given-names: Francesc
+      family-names: Serra-Graells
+    - given-names: Anton
+      family-names: Guimerà-Brunet
+    - given-names: "Jose A."
+      family-names: Garrido
+    - given-names: Anton
+      family-names: Sirota
